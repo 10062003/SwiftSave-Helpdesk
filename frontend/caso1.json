@@ -1,0 +1,7 @@
+﻿{
+  "cliente": "María García",
+  "documento": 1234567891,
+  "email": "maria@gmail.com",
+  "monto_inicial": 5000000,
+  "estado": "Abierto"
+}
